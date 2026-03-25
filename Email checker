@@ -6,3 +6,8 @@ for w in words:
         break
 else:
     print("This email looks safe")
+output:
+Enter the email text: send me your id for verify
+Warning: This email may be risky
+Enter the email text: id number
+This email looks safe
