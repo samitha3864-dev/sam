@@ -1,0 +1,11 @@
+domain1 = input("Enter first domain: ")
+domain2 = input("Enter second domain: ")
+if domain1 == domain2:
+    print("Domains are same")
+else:
+    print("Suspicious domain")
+output:
+Enter first domain: website
+Enter second domain: WebSite
+Suspicious domain
+
