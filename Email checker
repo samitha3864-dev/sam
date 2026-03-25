@@ -1,0 +1,8 @@
+email = input("Enter the email text: ")
+words = ["urgent", "verify", "password", "bank", "click"]
+for w in words:
+    if w in email.lower():
+        print("Warning: This email may be risky")
+        break
+else:
+    print("This email looks safe")
